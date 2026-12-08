@@ -1,7 +1,7 @@
-# Galeria Code Studeo
+# Portfólio Code Studeo
 
-Página única com sete projetos e galeria 3D horizontal. Navegue pelas setas da tela, pelas teclas direcionais, clicando nos previews laterais, arrastando com o mouse ou deslizando no celular. O carrossel faz loop do último para o primeiro e atualiza contador, progresso e endereço do projeto selecionado.
+Portfólio de página única com apresentação do estúdio, serviços e cartões de projetos em camadas. O layout se inspira na referência 3D fornecida e foi adaptado para a identidade e os sete trabalhos do Code Studeo.
 
-Abra `index.html` no navegador. Os previews usam os sites publicados dentro de iframes; o botão **Abrir site** abre a página selecionada em outra aba. As animações GSAP são carregadas por CDN. `prefers-reduced-motion` desativa as transições sem bloquear a navegação.
+Abra `index.html` no navegador. As capturas em `assets/previews/` alimentam as faixas visuais e os cartões; os botões de projeto abrem os sites publicados em outra aba.
 
-Para alterar endereços, capturas, nomes ou ordem dos sete projetos, edite `portfolio.config.js`. Não há referências aos projetos de advocacia nesta galeria.
+Para alterar nomes, segmentos, links, capturas ou ordem dos projetos, edite `portfolio.config.js`. O movimento das faixas acompanha a rolagem da página e respeita `prefers-reduced-motion`.
